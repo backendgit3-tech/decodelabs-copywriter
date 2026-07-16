@@ -1,0 +1,5 @@
+[
+  {"product_name": "AI Tool", "product_description": "AI-powered productivity tool", "platform": "linkedin", "tone": "professional"},
+  {"product_name": "Smart Watch", "product_description": "Fitness tracking smartwatch", "platform": "instagram", "tone": "casual"},
+  {"product_name": "Cloud Storage", "product_description": "Secure cloud storage", "platform": "email", "tone": "authoritative"}
+]
