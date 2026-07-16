@@ -32,23 +32,28 @@
 ## 📸 Screenshots
 
 ### 1. LinkedIn - Professional Tone
-![LinkedIn Professional](screenshots/linkedin_professional.png)
+![LinkedIn Professional](<img width="875" height="633" alt="Screenshot 2026-07-16 005757" src="https://github.com/user-attachments/assets/641c807d-8c67-4043-bbdb-b334052e4629" />
+)
 *Generated copy for LinkedIn with professional tone*
 
 ### 2. Instagram - Casual Tone
-![Instagram Casual](screenshots/instagram_casual.png)
+![Instagram Casual](screenshots/instagram_casual.png<img width="863" height="636" alt="Screenshot 2026-07-16 005845" src="https://github.com/user-attachments/assets/cbe0aec6-a6df-4d57-a627-b27fd3206072" />
+)
  Generated copy for Instagram with casual tone*
 
 ### 3. Email - Authoritative Tone
-![Email Authoritative](screenshots/email_authoritative.png)
+![Email Authoritative](<img width="863" height="636" alt="Screenshot 2026-07-16 005845" src="https://github.com/user-attachments/assets/c32af9d2-380b-48d3-a59e-c6a9bede5659" />
+)
  Generated copy for Email with authoritative tone*
 
 ### 4. Temperature Comparison
-![Temperature Comparison](screenshots/temperature_comparison.png)
+![Temperature Comparison](<img width="873" height="630" alt="Screenshot 2026-07-16 010135" src="https://github.com/user-attachments/assets/316d293c-13b3-4381-8052-6556341a7de8" />
+)
  Low temperature (0.2) vs High temperature (0.9) output*
 
 ### 5. Batch Processing
-![Batch Processing](screenshots/batch_processing.png)
+![Batch Processing](<img width="867" height="216" alt="Screenshot 2026-07-16 012249" src="https://github.com/user-attachments/assets/d95d6afd-851b-4718-8266-33c0ef2afdf4" />
+)
  Running batch processing with multiple products*
 
 ### 6. Error Handling
